@@ -17,7 +17,7 @@
 
 ## Objetivo
 <p>Praticar manipulação do DOM, estruturas condicionais e integração entre HTML, CSS e JavaScript.</p>
-<a href="https://kauanemota.github.io/Local-Tur-stico/">Ver projeto online</a>
+<a href="https://kauanemota.github.io/Projeto-Hora-do-Dia/">Ver projeto online</a>
 
 ## 👩‍💻 Autor
 
